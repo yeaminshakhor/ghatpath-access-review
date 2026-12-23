@@ -1,0 +1,5 @@
+rule_id,system_a,role_a,system_b,role_b,why
+SOD-1,finance,payment_creator,finance,payment_approver,One person could create a payment and approve it.
+SOD-2,finance,vendor_master,finance,payment_approver,One person could add a fake supplier and approve payments to it.
+SOD-3,booking_console,refund_initiator,booking_console,refund_approver,One person could raise a refund and approve it.
+SOD-4,booking_console,refund_approver,finance,payment_creator,One person could approve a refund and create the bank payment for it.

@@ -1,0 +1,21 @@
+job_title,directory,booking_console,finance,vpn
+Managing Director,account,report_viewer,gl_viewer,staff
+Operations Manager,account,report_viewer;route_planner,none,staff
+Route Planner,account,route_planner;report_viewer,none,staff
+Fleet Engineer,account,none,none,staff
+Accounts Executive,account,none,ap_clerk|payment_creator|gl_viewer,staff
+Finance Manager,account,report_viewer,payment_approver|vendor_master|gl_viewer|payroll_viewer,staff
+Refunds Officer,account,refund_approver;report_viewer,ap_clerk|payment_creator,none
+HR Executive,account,none,payroll_viewer,staff
+IT Support Engineer,account,user_admin;report_viewer,none,admin
+Security Analyst,account,report_viewer,none,admin
+Marketing Executive,account,report_viewer,none,staff
+Booking Agent,account,agent;refund_initiator,none,none
+Call Centre Team Lead,account,agent;refund_approver;report_viewer,none,none
+Depot Manager,account,counter_supervisor;report_viewer,none,staff
+Depot Supervisor,account,counter_supervisor;agent,none,none
+Counter Clerk,account,agent,none,none
+Driver,none,none,none,none
+Mechanic,none,none,none,none
+Contractor - Call centre agent,account,agent,none,none
+Contractor - IT vendor engineer,account,none,none,vendor
