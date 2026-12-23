@@ -6,7 +6,7 @@ To: Security lead. Date: 30 November 2026. Priority: act today.
 
 ### GCL-0138
 
-All accounts (disable any still enabled): directory: ashwini.ghorpade, booking\_console: ashwini.ghorpade@ghatpath.example
+All account: directory: ashwini.ghorpade, booking\_console: ashwini.ghorpade@ghatpath.example
 
 - booking\_console (ashwini.ghorpade@ghatpath.example): Last allowed day 2026-10-31; last sign-in 02 Nov 2026 10:12:00 IST.
 
