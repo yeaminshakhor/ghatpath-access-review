@@ -1,5 +1,3 @@
-#!/usr/bin/env python3
-"""Apply AR-1..AR-8 and SOD rules; write findings.csv. Run identity_map.py first."""
 import csv, re
 from collections import Counter, defaultdict
 from datetime import date, datetime, time, timedelta, timezone
