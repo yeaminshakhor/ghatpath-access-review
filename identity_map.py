@@ -1,5 +1,3 @@
-#!/usr/bin/env python3
-"""Build identity_map.csv (policy section 6). Run from the kit folder."""
 import csv
 from collections import Counter, defaultdict
 
